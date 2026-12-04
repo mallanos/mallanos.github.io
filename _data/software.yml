@@ -1,58 +1,62 @@
 # Software packages shown on the Software tab (_pages/software.md).
 # Fields:
 #   name, id (anchor used by /software/#id), description
-#   logo  — optional path to an image; without it the card shows a text badge
-#   repo  — GitHub URL; docs — optional documentation URL
-#   doi   — paper DOI; pub — number of the entry on the Publications page
+#   logo    — optional path to an image; without it the card shows a text badge
+#   repos   — list of {label, url}; label is the link text (e.g. GitHub)
+#   docs    — optional documentation URL; website — optional project website
+#   papers  — list of {doi, pub}; pub is the entry number on the Publications page
 
 - name: Meeko
   id: meeko
   description: Prepares ligands, proteins and nucleic acids for docking with AutoDock-GPU and AutoDock Vina, and converts docking results back into standard molecular formats.
-  repo: https://github.com/forlilab/Meeko
+  repos:
+    - {label: GitHub, url: "https://github.com/forlilab/Meeko"}
   docs: https://meeko.readthedocs.io
-  doi: 10.1021/acs.jcim.5c02271
-  pub: 21
+  papers:
+    - {doi: 10.1021/acs.jcim.5c02271, pub: 21}
 
 - name: CosolvKit
   id: cosolvkit
   description: Builds cosolvent molecular dynamics systems and analyzes the resulting simulations to map binding hotspots on protein surfaces.
-  repo: https://github.com/forlilab/cosolvkit
+  repos:
+    - {label: GitHub, url: "https://github.com/forlilab/cosolvkit"}
   docs: https://cosolvkit.readthedocs.io
-  doi: 10.1021/acs.jcim.4c01398
-  pub: 17
+  papers:
+    - {doi: 10.1021/acs.jcim.4c01398, pub: 17}
 
 - name: MolScrub
   id: molscrub
   logo: /assets/images/software/molscrub.png
   description: Generates 3D conformers and enumerates tautomers, protonation states and ring conformations of drug-like molecules for large-scale docking.
-  repo: https://github.com/forlilab/molscrub
-  doi: 10.26434/chemrxiv.15007659/v2
-  pub: 24
+  repos:
+    - {label: GitHub, url: "https://github.com/forlilab/molscrub"}
+  papers:
+    - {doi: 10.26434/chemrxiv.15007659/v2, pub: 24}
 
 - name: MCSwell
   id: mcswell
   description: GPU-accelerated Monte Carlo sampling to predict the positions and thermodynamics of water molecules in protein binding sites. Part of the WaterKit suite.
-  repo: https://github.com/forlilab/mcswell_cpp
-  doi: 10.26434/chemrxiv.15006567/v1
-  pub: 25
+  repos:
+    - {label: GitHub, url: "https://github.com/forlilab/mcswell_cpp"}
+  papers:
+    - {doi: 10.26434/chemrxiv.15006567/v1, pub: 25}
 
 - name: PAF-MD
   id: pafmd
   description: Samples alternative protein conformations with perturbed versions of AlphaFold2 (AlphaFold-RandomWalk and AlphaFold-Ensemble) combined with molecular dynamics simulations.
-  repo: https://github.com/forlilab/pafmd
-  doi: 10.1021/acs.jcim.5c02004
-  pub: 23
+  repos:
+    - {label: GitHub, url: "https://github.com/forlilab/pafmd"}
+  papers:
+    - {doi: 10.1021/acs.jcim.5c02004, pub: 23}
 
-- name: iRaPCA
-  id: irapca
-  description: Web app for clustering small-molecule libraries by iteratively combining feature bagging, principal component analysis and k-means.
-  repo: https://github.com/LIDeB/iRaPCA-v1.0
-  doi: 10.1021/acs.jcim.2c00265
-  pub: 7
-
-- name: SOMoC
-  id: somoc
-  description: Web app for clustering small molecules by combining molecular fingerprints, UMAP dimensionality reduction and Gaussian mixture models.
-  repo: https://github.com/LIDeB/SOMoC-v1.0
-  doi: 10.1021/acs.jcim.2c00265
-  pub: 7
+- name: LIDeB Tools
+  id: lidebtools
+  logo: /assets/images/software/lideb-tools.png
+  description: Suite of free, open-source cheminformatics web apps, including iRaPCA (feature bagging + PCA + k-means) and SOMoC (fingerprints + UMAP + Gaussian mixture models) for clustering small-molecule libraries.
+  website: https://lideb.biol.unlp.edu.ar/?page_id=1076
+  repos:
+    - {label: iRaPCA, url: "https://github.com/LIDeB/iRaPCA-v1.0"}
+    - {label: SOMoC, url: "https://github.com/LIDeB/SOMoC-v1.0"}
+  papers:
+    - {doi: 10.1021/acs.jcim.2c00265, pub: 7}
+    - {doi: 10.1016/j.ailsci.2022.100049, pub: 8}

@@ -59,10 +59,10 @@ classes: wide publications-page
 **[9]** M. E. Gantner, D. N. Prada Gori, **M. A. Llanos**, A. Talevi, A. Angeli, D. Vullo, C. T. Supuran, L. Gavernet. "Identification of New Carbonic Anhydrase VII Inhibitors by Structure-Based Virtual Screening." *Journal of Chemical Information and Modeling.* 2022, 62, 4760–4770. [https://doi.org/10.1021/acs.jcim.2c00910](https://doi.org/10.1021/acs.jcim.2c00910)
 
 <a id="pub-8"></a>
-**[8]** D. N. Prada Gori, L. N. Alberca, S. Rodriguez, J. I. Alice, **M. A. Llanos**, C. L. Bellera, A. Talevi. "LIDeB Tools: A Latin American resource of freely available, open-source cheminformatics apps." *Artificial Intelligence in the Life Sciences.* 2022, 2, 100049. [https://doi.org/10.1016/j.ailsci.2022.100049](https://doi.org/10.1016/j.ailsci.2022.100049)
+**[8]** D. N. Prada Gori, L. N. Alberca, S. Rodriguez, J. I. Alice, **M. A. Llanos**, C. L. Bellera, A. Talevi. "LIDeB Tools: A Latin American resource of freely available, open-source cheminformatics apps." *Artificial Intelligence in the Life Sciences.* 2022, 2, 100049. [https://doi.org/10.1016/j.ailsci.2022.100049](https://doi.org/10.1016/j.ailsci.2022.100049) · [<i class="fas fa-code" aria-hidden="true"></i> Software](/software/#lidebtools)
 
 <a id="pub-7"></a>
-**[7]** D. N. Prada Gori, **M. A. Llanos**, C. L. Bellera, A. Talevi, L. N. Alberca. "iRaPCA and SOMoC: Development and Validation of Web Applications for New Approaches for the Clustering of Small Molecules." *Journal of Chemical Information and Modeling.* 2022, 62, 2987–2998. [https://doi.org/10.1021/acs.jcim.2c00265](https://doi.org/10.1021/acs.jcim.2c00265) · [<i class="fas fa-code" aria-hidden="true"></i> Software](/software/#irapca)
+**[7]** D. N. Prada Gori, **M. A. Llanos**, C. L. Bellera, A. Talevi, L. N. Alberca. "iRaPCA and SOMoC: Development and Validation of Web Applications for New Approaches for the Clustering of Small Molecules." *Journal of Chemical Information and Modeling.* 2022, 62, 2987–2998. [https://doi.org/10.1021/acs.jcim.2c00265](https://doi.org/10.1021/acs.jcim.2c00265) · [<i class="fas fa-code" aria-hidden="true"></i> Software](/software/#lidebtools)
 
 <a id="pub-6"></a>
 **[6]** C. L. Bellera, **M. A. Llanos**, M. E. Gantner, S. Rodriguez, L. Gavernet, M. Comini, A. Talevi. "Can drug repurposing strategies be the solution to the COVID-19 crisis?" *Expert Opinion on Drug Discovery.* 2021, 16, 605–612. [https://doi.org/10.1080/17460441.2021.1863943](https://doi.org/10.1080/17460441.2021.1863943)
