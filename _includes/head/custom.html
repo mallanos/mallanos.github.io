@@ -3,6 +3,18 @@
 <!-- Academicons (ORCID / Google Scholar icons in the sidebar and footer) -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
 
+<!-- Open links to other sites in a new tab (links within this site stay in the same tab) -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (/^https?:$/.test(a.protocol) && a.hostname !== window.location.hostname) {
+        a.setAttribute('target', '_blank');
+        a.setAttribute('rel', 'noopener');
+      }
+    });
+  });
+</script>
+
 <!-- Machine-readable summary for AI agents -->
 <link rel="alternate" type="text/markdown" title="llms.txt" href="{{ '/llms.txt' | absolute_url }}">
 
