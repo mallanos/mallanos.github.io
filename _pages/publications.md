@@ -1,5 +1,6 @@
 ---
 permalink: /publications/
+description: "Peer-reviewed publications and preprints by Manuel A. Llanos in computational drug discovery, molecular docking, AlphaFold-based conformational sampling, antivirals, Chagas disease and epilepsy."
 title: "Publications"
 classes: wide publications-page
 ---

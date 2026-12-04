@@ -1,5 +1,6 @@
 ---
 permalink: /experience/
+description: "Professional experience of Manuel A. Llanos: Staff Scientist at Scripps Research (Forli Lab), postdoctoral research, peer review and service in computational drug discovery."
 title: "Professional Experience"
 classes: experience-page
 

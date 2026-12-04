@@ -1,5 +1,6 @@
 ---
 permalink: /research/
+description: "Research of Manuel A. Llanos: structure-based drug design, molecular docking, virtual screening, molecular dynamics, antivirals (CAMPP), covalent probes and the AutoDock Suite at Scripps Research."
 title: "Research"
 classes: research-page
 

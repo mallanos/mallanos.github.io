@@ -1,5 +1,6 @@
 ---
 permalink: /awards/
+description: "Awards and distinctions of Manuel A. Llanos, including the Dr. Enrique Herrero Ducloux Award for best doctoral thesis (Argentine Chemical Society)."
 title: "Awards & Distinctions"
 ---
 

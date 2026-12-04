@@ -1,5 +1,8 @@
 ---
-permalink: /about/
+permalink: /
+redirect_from:
+  - /about/
+description: "Manuel A. Llanos, Ph.D. — Staff Scientist at Scripps Research (Forli Lab) working on computational drug discovery: molecular docking, virtual screening, molecular dynamics and open-source software."
 title: "About"
 classes: about-page
 

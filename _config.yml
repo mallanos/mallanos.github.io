@@ -2,8 +2,23 @@
 title: "Manuel A. Llanos, Ph.D."
 masthead_title: "Manuel A. Llanos, Ph.D."
 description: >-
-  Staff Scientist at The Scripps Research Institute, La Jolla, CA.
-  Computational drug discovery, structure-based drug design, and molecular simulations.
+  Manuel A. Llanos, Ph.D. — Staff Scientist at Scripps Research (Forli Lab), La Jolla, CA.
+  Computational drug discovery, structure-based drug design, molecular docking,
+  virtual screening, molecular dynamics and open-source scientific software (AutoDock Suite, Meeko).
+url: "https://mallanos.github.io"
+repository: "mallanos/mallanos.github.io"
+baseurl: ""
+social:
+  type: Person
+  name: "Manuel A. Llanos"
+  links:
+    - "https://orcid.org/0000-0002-9120-4951"
+    - "https://scholar.google.com/citations?user=-4oCqpYAAAAJ"
+    - "https://github.com/mallanos"
+    - "https://www.linkedin.com/in/manuel-llanos"
+og_image: "/assets/images/bio-photoV2.jpg"
+twitter:
+  card: "summary"
 minimal_mistakes_skin: "sunrise" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 search: true
 
@@ -16,6 +31,12 @@ timezone: America/Los_Angeles
 
 include:
   - _pages
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .claude
 
 plugins:
   - jekyll-paginate
@@ -24,6 +45,7 @@ plugins:
   - jekyll-feed
   - jemoji
   - jekyll-include-cache
+  - jekyll-redirect-from
 
 # Analytics
 analytics:
@@ -50,6 +72,9 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/mallanos"
+    - label: "Google Scholar"
+      icon: "ai ai-fw ai-google-scholar"
+      url: "https://scholar.google.com/citations?user=-4oCqpYAAAAJ"
     - label: "ORCID"
       icon: "ai ai-fw ai-orcid"
       url: "https://orcid.org/0000-0002-9120-4951"
@@ -65,6 +90,9 @@ footer:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/mallanos"
+    - label: "Google Scholar"
+      icon: "ai ai-fw ai-google-scholar"
+      url: "https://scholar.google.com/citations?user=-4oCqpYAAAAJ"
     - label: "ORCID"
       icon: "ai ai-fw ai-orcid"
       url: "https://orcid.org/0000-0002-9120-4951"

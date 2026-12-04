@@ -1,5 +1,6 @@
 ---
 permalink: /software/
+description: "Open-source drug discovery software by Manuel A. Llanos and collaborators: Meeko, CosolvKit, MolScrub, MCSwell, PAF-MD and LIDeB Tools."
 title: "Software"
 classes: wide software-page
 ---
