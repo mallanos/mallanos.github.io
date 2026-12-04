@@ -23,6 +23,8 @@ My research lies at the intersection of computational chemistry, structural biol
 
 CAMPP is one of nine NIH-funded Antiviral Drug Discovery (AViDD) Centers for Pathogens of Pandemic Concern, with a mission to develop broad-spectrum antiviral drugs against coronaviruses and other viruses with pandemic potential. As part of Core E — Structural Biology and Computational Modeling, I provided computational modeling support during the hit identification and lead optimization phases, applying structure-based techniques to prioritize candidates for experimental testing.
 
+**Related publications:** [[26]](/publications/#pub-26)
+
 ---
 
 ### Computer-Aided Drug Discovery National Resource — AutoDock Suite
