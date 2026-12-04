@@ -21,6 +21,8 @@ twitter:
   card: "summary"
 minimal_mistakes_skin: "sunrise" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 search: true
+atom_feed:
+  hide: true
 
 # Build settings
 markdown: kramdown
@@ -42,7 +44,6 @@ plugins:
   - jekyll-paginate
   - jekyll-sitemap
   - jekyll-gist
-  - jekyll-feed
   - jemoji
   - jekyll-include-cache
   - jekyll-redirect-from
