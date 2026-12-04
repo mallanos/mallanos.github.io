@@ -88,12 +88,6 @@
   font-weight: bold;
   letter-spacing: 0.04em;
 }
-.page__content .software-card__name {
-  margin: 0 0 0.4em;
-  padding: 0;
-  border: none;
-  font-size: 1.15em;
-}
 .software-card__desc {
   flex: 1;
   margin: 0 0 0.9em;
@@ -110,11 +104,5 @@
   }
   a:hover {
     text-decoration: underline;
-  }
-}
-.software-card__pubs {
-  white-space: nowrap;
-  a {
-    margin-left: 0.35em;
   }
 }
